@@ -1,4 +1,8 @@
-# Project's name: Still ongoing with new proposal
+# Project's name
+Still ongoing with new proposal
+
+## Description:
+Description 
 
 ## Weekly plan:
 ### Week 1 (10 - 13 April):
