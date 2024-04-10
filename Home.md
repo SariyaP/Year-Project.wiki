@@ -6,5 +6,5 @@ Description
 
 ## Weekly plan:
 ### Week 1 (10 - 13 April):
-* Find new dataset
-* Rewrite the proposal
+* Find new dataset and rewrite proposal
+* Get approved
