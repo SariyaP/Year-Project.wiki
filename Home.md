@@ -20,4 +20,4 @@ This project aims to visualize the cereal nutrition data and filter cereal accor
 * Finish all code
 * Release Project 1.0
 
-[Installation.txt](https://github.com/SariyaP/Year-Project/files/15282351/Installation.txt)
+[Installation.md](https://github.com/SariyaP/Year-Project/files/15282360/Installation.md)
